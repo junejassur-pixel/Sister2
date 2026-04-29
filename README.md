@@ -7,7 +7,7 @@
         :root { --hp-gold: #eeba30; --hp-red: #740001; --hp-lightred: #1a1a1a; }
         body, html { margin: 0; padding: 0; height: 100%; background: var(--pastel purple); font-family: 'Georgia', serif; color: sky blue; overflow: hidden; }
         .slide { height: 100vh; width: 100vw; display: flex; flex-direction: cente; align-items: center; justify-content: center; position: absolute; transition: transform 0.8s ease-in-out; }
-        .cake { position: center; width: 200px; height: 150px; background: #FA8072; border-radius: 10px; margin-top: 30px; }
+        .cake {[ ](https://www.bakedbyrachel.com/harry-potter-layer-cake/)position: center; width: 200px; height: 150px; background: #FA8072; border-radius: 10px; margin-top: 30px; }
         .candles { position: absolute; top: -30px; left: 50%; width: 10px; height: 30px; background: silver; transform: translateX(-50%); }
         .flame { position: absolute; top: -10px; left: 50%; width: 10px; height: 20px; background: orange; border-radius: 50%; transform: translateX(-50%); animation: flicker 5s infinite; }
         @keyframes flicker { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
